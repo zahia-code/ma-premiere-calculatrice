@@ -2,7 +2,7 @@ def calculatrice():
     print("--- Ma Super Calculatrice ---")
     try:
         num1 = float(input("Entrez le premier nombre : "))
-        operateur = input("Choisissez l'opération (+, -, *, /) : ")
+        operateur = input("Choisissez l'opération (+, -, *, /, **) : ")
         num2 = float(input("Entrez le deuxième nombre : "))
 
         if operateur == '+':
@@ -13,6 +13,8 @@ def calculatrice():
             res = num1 * num2
         elif operateur == '/':
             res = num1 / num2
+        elif operateur == '**':
+            res= num1 ** num2
         else:
             print("Erreur : Opérateur inconnu.")
             return
